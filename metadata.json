@@ -1,0 +1,8 @@
+{
+  "name": "Super Multiplier 3000",
+  "description": "Un jeu de multiplication gamifié pour apprendre les tables de 1 à 8 tout en gagnant du temps de jeu de console.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
